@@ -82,6 +82,7 @@ h3 + p {
     font-size: 16px;
     line-height: 1.4;
     color:#591528;
+    font-family: "Montserrat";
 }
 p:has(b) {
     text-align: center;
