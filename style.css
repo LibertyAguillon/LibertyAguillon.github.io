@@ -533,14 +533,16 @@ p:has(b) {
 }
 @media screen and (max-width: 1200px) {
     .header-nav {
-        display: flex;
+        display: none;
         flex-direction: column;
         align-items: center;
         background: #E4ECF1;
+        top: 0;
+        left: 0;
         width: 100%;
         height: 100vh;
         justify-content: flex-start;
-        position: relative;
+        position: fixed;
     }
     .header-nav .nav-links {
         display: flex;
