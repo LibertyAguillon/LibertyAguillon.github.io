@@ -532,6 +532,9 @@ p:has(b) {
 }
 }
 @media screen and (max-width: 1200px) {
+    body:has(.header-nav[style*="display: block"]) {
+        overflow: hidden
+    }
     .header-nav {
         display: none;
         flex-direction: column;
