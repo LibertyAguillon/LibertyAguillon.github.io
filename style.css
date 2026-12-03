@@ -604,6 +604,7 @@ p:has(b) {
         height: auto;
     }
     .mobile-home-header .hamburger {
+        display: block;
         font-size: 80px;
         color: #591528;
     }
